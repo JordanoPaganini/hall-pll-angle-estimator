@@ -37,8 +37,9 @@ Intermediate implementations may use discrete sector estimation or angular inter
 5. Write comments that explain non-obvious intent, constraints, or reasoning. Do not restate self-explanatory code or add redundant comments.
 6. Keep GitHub code documentation and Notion engineering documentation separate. Follow [`.codex/documentation-standard.md`](.codex/documentation-standard.md).
 7. Follow the versioning, changelog, branch, and commit rules in [`.codex/versioning-standard.md`](.codex/versioning-standard.md).
-8. If a necessary engineering decision is not documented, do not invent it silently. Identify the gap explicitly and request or record a decision before relying on it.
-9. Review all changed code and documentation before considering a task complete.
+8. Follow [`.codex/coding-standard.md`](.codex/coding-standard.md) for module boundaries, public configuration, generated files, optional diagnostics, and verification.
+9. If a necessary engineering decision is not documented, do not invent it silently. Identify the gap explicitly and request or record a decision before relying on it.
+10. Review all changed code and documentation before considering a task complete.
 
 ## Workflow
 
@@ -64,3 +65,6 @@ Intermediate implementations may use discrete sector estimation or angular inter
 
 - [Documentation standard](.codex/documentation-standard.md)
 - [Versioning standard](.codex/versioning-standard.md)
+- [Coding standard](.codex/coding-standard.md)
+- [SimNodus workflow and verified limitations](.codex/simnodus.md) — read before editing or running simulator projects.
+- [Estimator integration and diagnostics](.codex/estimator-standard.md)

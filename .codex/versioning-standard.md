@@ -33,7 +33,9 @@ Group entries by version and keep descriptions short, concrete, and consistent w
 
 Develop directly on `main`.
 
-Do not create feature, fix, release, documentation, experiment, or other routine development branches.
+Do not create routine development branches unless explicitly requested by the user. When approval is pending and the user requests isolation, use a codex/ review branch, publish the candidate there, and merge only after approval.
+
+The current PLL and relative calibration candidate is v1.2.0 on codex/review-v1.2.0. Version 1.1.0 remains an unreleased Hall acquisition milestone. Do not create a final release tag or GitHub release for an unapproved candidate.
 
 Branches named `legacy/vN` are reserved exclusively for preserving legacy major-version lines, where `N` is the preserved major version, for example:
 

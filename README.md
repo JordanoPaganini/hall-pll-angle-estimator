@@ -20,7 +20,11 @@ The project targets the STM32F407VET6 and is designed to interpret Hall states a
 
 ## Status
 
-Project setup and engineering definition are in progress. The final estimator will use a PLL.
+Version 1.2.0 is in local review. The STM32 firmware captures Hall edges with TIM2 and runs a 10 kHz phase predictor with edge-based corrections. It publishes estimate electrical angle, electrical speed and validity. Relative mechanical angle and direction are available on demand. Optional Hall sector calibration produces explicit candidate tables. See [Hall acquisition](docs/leitura-hall.md), [rotor calculations](docs/calculos-rotor.md) and the [PLL guide and diagnostic code table](docs/pll.md).
+
+## Simulation
+
+The SimNodus 0.20.0 bench is saved in [simulation/hall-bench.snx](simulation/hall-bench.snx), with a [diagram preview](simulation/hall-bench.png). It connects an ESP32-C3 stimulus generator to the STM32F407VET6 Hall inputs and reserves a separate UART link. Both devices intentionally have no firmware. See [simulator working notes](.codex/simnodus.md) for automation, connections, validation evidence and emulator limits.
 
 ## License
 

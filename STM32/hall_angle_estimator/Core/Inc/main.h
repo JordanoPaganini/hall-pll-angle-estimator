@@ -57,12 +57,6 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define HALL_PHASE_C_Pin GPIO_PIN_10
-#define HALL_PHASE_C_GPIO_Port GPIOC
-#define HALL_PHASE_B_Pin GPIO_PIN_11
-#define HALL_PHASE_B_GPIO_Port GPIOC
-#define HALL_PHASE_A_Pin GPIO_PIN_12
-#define HALL_PHASE_A_GPIO_Port GPIOC
 
 /* USER CODE BEGIN Private defines */
 

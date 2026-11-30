@@ -1,0 +1,9 @@
+# Estimator integration and diagnostics
+
+- Keep reusable estimator and Hall acquisition under Modules, with public headers in Inc and implementation in Src. Keep main limited to configuration, initialization and scheduling. Publish current state through a coherent snapshot for firmware readers and a named memory object for stopped debugger inspection. Compute alternate units and temporal queries on demand.
+- Run periodic estimation independently of optional queries. Keep Hall interrupt work bounded. Use independent host test files and keep simulator/HIL runners outside application firmware. Future scripts should select the scenario, build only the required instrumentation and collect results.
+- Compile terminal logs out by default. Levels are Critical, Warning, Info 1 and Info 2 in increasing verbosity. Critical covers failures that prevent operation; Warning covers recoverable invalid data; Info 1 covers state and summary; Info 2 covers selectable internal values. Invalid detail masks must not stop estimation. Keep formatting and I/O outside ISRs and outside the estimator update.
+- Use hexadecimal 0xYXX. Y=1 identifies the Hall PLL module. Info uses 0x100. For other records use the middle nibble for origin and the last for the condition. Begin terminal records with the code and document codes and first actions. Expose fatal status independently of the optional logger because bare-metal firmware has no process exit.
+- Keep optional logging isolated so transport can move to a shared module. File output is future work, retaining a bounded number of newest records and excluding Info 2.
+
+- Publish electric angle, electric speed and validity through the periodic estimator interface. Derive direction from captured sector order only on request. Keep relative Hall sector calibration opt-in at build time and explicitly invoked. Relative calibration must leave absolute electrical zero uncalibrated.
